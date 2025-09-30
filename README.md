@@ -31,3 +31,11 @@ Tiện ích mở rộng Chrome/Edge (Manifest V3) hỗ trợ trò chơi **Nối 
 - `Alt + A`: Bật/Tắt nhanh chế độ **Tự nối**.
 - `Alt + S`: Điền và gửi ngay từ gợi ý đầu tiên khi đang tới lượt.
 - `Alt + H`: Ẩn/Hiện bảng điều khiển nổi.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).

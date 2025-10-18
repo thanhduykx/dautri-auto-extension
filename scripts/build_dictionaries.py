@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """
 Builds compact Vietnamese and English word-chain dictionaries and extension icons
 for the dautri.com Nối Từ Chrome Extension.

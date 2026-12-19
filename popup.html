@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đấu Trí Auto</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Logo" class="logo" />
+        <div>
+          <div class="title">Đấu Trí Auto</div>
+          <div class="sub">Tự điền &amp; Nối từ dautri.com</div>
+        </div>
+      </div>
+      <span class="pill">VI + EN</span>
+    </header>
+
+    <section class="card">
+      <div class="field-label">Chế độ hoạt động</div>
+      <div class="seg" id="mode-seg">
+        <button type="button" class="seg-btn" data-mode="suggest_only">Chỉ gợi ý</button>
+        <button type="button" class="seg-btn" data-mode="auto_fill">Tự điền</button>
+        <button type="button" class="seg-btn" data-mode="auto_send">Tự nối</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="field-row">
+        <span class="field-label">Chiến thuật chọn từ</span>
+        <select id="strategy-select">
+          <option value="safe">🛡️ An toàn (Chuẩn từ điển)</option>
+          <option value="natural">🎲 Ngẫu nhiên tự nhiên</option>
+          <option value="trap">⚔️ Gài từ khó (Ít đường nối)</option>
+          <option value="long">📏 Ưu tiên từ dài</option>
+        </select>
+      </label>
+
+      <div class="field-row">
+        <div class="row-between">
+          <span class="field-label">Độ trễ phản hồi</span>
+          <span class="val" id="delay-val">650 ms</span>
+        </div>
+        <input type="range" id="delay-range" min="0" max="4000" step="50" />
+      </div>
+
+      <label class="check-row">
+        <input type="checkbox" id="random-jitter-cb" />
+        <span>Dao động trễ ngẫu nhiên (±25%)</span>
+      </label>
+      <label class="check-row">
+        <input type="checkbox" id="human-typing-cb" />
+        <span>Mô phỏng gõ từng chữ tự nhiên</span>
+      </label>
+      <label class="check-row">
+        <input type="checkbox" id="auto-retry-cb" />
+        <span>Tự đổi từ khác nếu server từ chối</span>
+      </label>
+
+      <label class="field-row">
+        <span class="field-label">Tự bỏ phiếu khi gặp từ lạ</span>
+        <select id="auto-vote-select">
+          <option value="off">Tắt (tự bấm tay)</option>
+          <option value="reject">Tự bấm Bác</option>
+          <option value="accept">Tự bấm Chấp nhận</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="actions">
+      <button type="button" id="show-hud-btn" class="btn primary">Hiện bảng nổi trên trang</button>
+      <button type="button" id="reset-btn" class="btn ghost">Mặc định</button>
+    </section>
+
+    <footer class="foot">
+      <div>Phím tắt trong phòng: <code>Alt+A</code> Bật/Tắt Tự nối · <code>Alt+S</code> Gửi ngay · <code>Alt+H</code> Ẩn/Hiện bảng</div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

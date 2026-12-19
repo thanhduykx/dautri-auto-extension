@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Đấu Trí Auto - Tự Điền & Nối Từ",
+  "version": "1.0.0",
+  "description": "Tiện ích tự động điền, gợi ý và nối từ Tiếng Việt & Tiếng Anh cho dautri.com.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://dautri.com/*",
+    "https://*.dautri.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dautri.com/*",
+        "https://*.dautri.com/*"
+      ],
+      "js": [
+        "data/vi_dict.js",
+        "data/en_dict.js",
+        "utils/solver.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Đấu Trí Auto - Tự Điền & Nối Từ",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

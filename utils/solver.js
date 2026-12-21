@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Shared Nối Từ word normalization, out-degree calculation, and strategy ranking
  * for dautri.com (Vietnamese 2-syllable chaining & English 1/2-letter chaining).

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 'use strict';
 
 const assert = require('assert');

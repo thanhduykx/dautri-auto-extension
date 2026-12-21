@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * dautri.com Nối Từ Auto-Fill & Auto-Chain Content Script
  * Uses Shadow DOM floating HUD + React controlled-input automation + MutationObserver retry loop.
